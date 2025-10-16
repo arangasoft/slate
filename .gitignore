@@ -17,8 +17,17 @@ build/
 .vagrant
 .sass-cache
 
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
 # YARD artifacts
 .yardoc
 _yardoc
 doc/
 .idea/
+
+# Script examples and outputs
+scripts/example_*.csv
